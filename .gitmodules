@@ -5,3 +5,6 @@
 [submodule "mcdabench"]
 	path = mcdabench
 	url = https://github.com/cagataycebeci/mcdabench
+[submodule "mixtopsis"]
+	path = mixtopsis
+	url = https://github.com/cran/mixtopsis
